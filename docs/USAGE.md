@@ -15,7 +15,7 @@ Calm View also works in Microsoft Edge and other Chromium browsers that can inst
   It appears on boards whose active sprint has a goal. If the sprint has no goal, or the board has no sprints
   (for example a Kanban board), no bar is shown. The × button hides the bar until the next page load.
 - **Work item view:** the full description, all child work items, all linked work items and the "more details"
-  fields are opened as the work item loads. If you collapse a section yourself, Calm View leaves it collapsed.
+  fields are opened as the work item loads. If you collapse a section yourself, Calm View leaves it collapsed while you stay on that work item; it opens again the next time the work item loads.
 - **Confluence pages** (`/wiki/`) are not touched.
 
 ## Options

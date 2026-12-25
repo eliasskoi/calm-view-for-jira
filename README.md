@@ -18,9 +18,9 @@ work item loads.
 - Always shows the full description
 - Always shows all child work items and all linked work items
 - Always opens the "more details" fields
-- You can still collapse anything by hand; Calm View does not re-open what you closed
+- You can still collapse a section by hand; Calm View will not re-open it while you stay on that work item
 - Every feature can be switched off in the options page
-- Works in any Jira UI language: it uses Jira's own element ids, not button texts (tested in English and Finnish Jira)
+- Does not depend on the Jira UI language: it uses Jira's own element ids, not button texts (tested in English and Finnish Jira)
 - Administrators can preset or lock the settings with Chrome enterprise policy
 
 It never edits Jira data. It only clicks Jira's own "show more" style controls that are still collapsed.
