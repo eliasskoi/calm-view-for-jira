@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private contact (security issues, anything not for public)
+    url: https://github.com/eliasskoi/calm-view-for-jira/blob/main/SUPPORT.md#private-contact
+    about: See the support page for the private contact address.
