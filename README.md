@@ -11,7 +11,7 @@ work item loads.
 
 ![Sprint goal back on the board: without and with Calm View](docs/compare_board_1280x800.png)
 
-**Install:** Chrome Web Store link will be added here when the extension is published.
+**Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/gbdkkjebcpknehjmhkfogcpgiffnkomo?utm_source=github&utm_medium=readme) (free)
 
 ## What it does
 - Shows the active sprint goal and end date on board pages
@@ -33,6 +33,10 @@ It never edits Jira data. It only clicks Jira's own "show more" style controls t
 Calm View collects nothing. It has no analytics, no tracking, no servers and no remote code. Its only permission is
 `storage`, for your six on/off choices. The only network request it makes goes to the Jira site you are viewing, to
 read the active sprint for the sprint goal bar. Full policy: [PRIVACY.md](PRIVACY.md).
+
+## Guides
+- [How to show the sprint goal on a Jira Cloud board (2026)](docs/how-to-show-sprint-goal-on-jira-cloud-board.md)
+- [How to always show the full description in Jira Cloud's new work item view (2026)](docs/how-to-always-show-full-description-in-jira-cloud.md)
 
 ## Documentation
 - [How to use, options, site access and administrator policy](docs/USAGE.md)
